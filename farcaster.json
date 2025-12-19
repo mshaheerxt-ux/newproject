@@ -1,0 +1,25 @@
+{
+  "miniapp": {
+    "version": "1",
+    "name": "User Sharing Database App",
+    "iconUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_88f44fe0-276e-4ec3-bf53-e1aed99a8afb-Y6yuSfj55ee3fWF193jkBqQWN6mj35",
+    "homeUrl": "https://will-customs-488.app.ohara.ai",
+    "imageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_88f44fe0-276e-4ec3-bf53-e1aed99a8afb-Y6yuSfj55ee3fWF193jkBqQWN6mj35",
+    "buttonTitle": "Open with Ohara",
+    "splashImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/farcaster/splash_images/splash_image1.svg",
+    "splashBackgroundColor": "#ffffff",
+    "tags": [
+      "ohara",
+      "mini-app",
+      "base",
+      "farcaster"
+    ],
+    "primaryCategory": "entertainment",
+    "ogTitle": "User Sharing Database App",
+    "ogImageUrl": "https://usdozf7pplhxfvrl.public.blob.vercel-storage.com/thumbnail_88f44fe0-276e-4ec3-bf53-e1aed99a8afb-Y6yuSfj55ee3fWF193jkBqQWN6mj35",
+    "screenshotUrls": []
+  },
+  "baseBuilder": {
+    "ownerAddress": ""
+  }
+}
